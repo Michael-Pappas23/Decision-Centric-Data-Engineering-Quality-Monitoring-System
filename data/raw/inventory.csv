@@ -1,0 +1,8 @@
+Product_ID,Product_Name,Stock_Level,Reorder_Point
+P001,Laptop,15,5
+P002,Mouse,5,5
+P003,Monitor,20,10
+P004,Keyboard,100,5
+P004,Speakers,,5
+P005,Headphones,2,5
+P006,USB Disk,-2,5

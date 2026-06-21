@@ -1,0 +1,9 @@
+pycache/
+.pyc
+
+.vscode/
+
+database/*.db
+
+outputs/*.csv
+outputs/*.pdf
